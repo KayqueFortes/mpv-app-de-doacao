@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage 
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="MvpApp.Views.InstituicoesPage"
+    Title="Instituições">
+
+    <Grid RowDefinitions="Auto,Auto,*" Padding="15">
+
+        <!-- TÍTULO CENTRALIZADO -->
+        <Label Grid.Row="0"
+               Text="Instituições"
+               HorizontalOptions="Center"
+               FontSize="28"
+               FontAttributes="Bold"
+               TextColor="White"
+               Margin="0,0,0,10"/>
+
+        <!-- CAMPOS DE PESQUISA -->
+        <Frame Grid.Row="1"
+               CornerRadius="25"
+               Padding="0"
+               HasShadow="False"
+               BorderColor="LightGray"
+               BackgroundColor="#222">
+
+            <Grid ColumnDefinitions="*,Auto" Padding="10,0">
+                <Entry x:Name="pesquisaEntry" 
+                       Placeholder="Pesquise aqui"
+                       TextColor="White"/>
+
+                <Image Source="placeholder_search.png"
+                       WidthRequest="20"
+                       HeightRequest="20"/>
+            </Grid>
+        </Frame>
+
+        <!-- LISTA 100% ROLÁVEL -->
+        <CollectionView 
+            Grid.Row="2"
+            x:Name="instituicoesList"
+            SelectionMode="Single"
+            SelectionChanged="OnSelecionado"
+            VerticalOptions="FillAndExpand"
+            ItemsLayout="VerticalList">
+
+            <CollectionView.ItemsLayout>
+                <LinearItemsLayout Orientation="Vertical"
+                                   ItemSpacing="25" />
+            </CollectionView.ItemsLayout>
+
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+
+                    <Frame Padding="10"
+                           CornerRadius="20"
+                           HasShadow="True"
+                           BackgroundColor="White">
+
+                        <VerticalStackLayout Spacing="10">
+
+                            <!-- IMAGEM COM ARREDONDAMENTO -->
+                            <Frame CornerRadius="20"
+                                   Padding="0"
+                                   HasShadow="False">
+
+                                <Image Source="{Binding Imagem}"
+                                       HeightRequest="160"
+                                       Aspect="AspectFill"
+                                       BackgroundColor="LightGray"/>
+                            </Frame>
+
+                            <Label Text="{Binding Nome}"
+                                   FontSize="20"
+                                   FontAttributes="Bold"
+                                   TextColor="Black"
+                                   HorizontalOptions="Center"/>
+                        </VerticalStackLayout>
+
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+
+        </CollectionView>
+
+    </Grid>
+
+</ContentPage>
+
+

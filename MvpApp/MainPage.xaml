@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ContentPage 
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="MvpApp.MainPage"
+    Title="Login">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="20" Padding="30">
+
+            <!-- Logo -->
+            <Image Source="logo.png"
+                   HeightRequest="120"
+                   HorizontalOptions="Center"
+                   Aspect="AspectFit"/>
+
+            <!-- Email -->
+            <Label Text="Email" FontSize="Medium"/>
+            <Entry x:Name="emailEntry"
+                   Placeholder="Digite seu Email"/>
+
+            <!-- Senha -->
+            <Label Text="Senha" FontSize="Medium"/>
+            <Entry x:Name="senhaEntry"
+                   Placeholder="Digite sua Senha"
+                   IsPassword="True"/>
+
+            <!-- Esqueceu -->
+            <Label Text="Esqueceu a senha?"
+                   HorizontalOptions="End"
+                   TextColor="Blue"
+                   FontSize="13"
+                   TextDecorations="Underline"/>
+
+            <!-- Entrar -->
+            <Button Text="ENTRAR"
+                    BackgroundColor="#007ACC"
+                    TextColor="White"
+                    FontAttributes="Bold"
+                    CornerRadius="8"
+                    Clicked="OnEntrarClicked"/>
+
+            <!-- Acesso ao cadastro -->
+            <HorizontalStackLayout HorizontalOptions="Center" Spacing="5">
+                <Label Text="Ainda não tem cadastro?" />
+                <Label Text="Clique aqui"
+                       TextColor="Blue"
+                       TextDecorations="Underline">
+                    <Label.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnCadastrarClicked"/>
+                    </Label.GestureRecognizers>
+                </Label>
+            </HorizontalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

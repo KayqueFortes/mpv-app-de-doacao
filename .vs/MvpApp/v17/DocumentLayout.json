@@ -1,0 +1,339 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kayqu\\OneDrive\\Documentos\\kayqueProgramador\\MvpApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{647EFAA9-54AF-4A38-ADE6-8E7D93DBE0DD}|MvpApp\\MvpApp.csproj|c:\\users\\kayqu\\onedrive\\documentos\\kayqueprogramador\\mvpapp\\mvpapp\\views\\instituicoespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{647EFAA9-54AF-4A38-ADE6-8E7D93DBE0DD}|MvpApp\\MvpApp.csproj|solutionrelative:mvpapp\\views\\instituicoespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647EFAA9-54AF-4A38-ADE6-8E7D93DBE0DD}|MvpApp\\MvpApp.csproj|c:\\users\\kayqu\\onedrive\\documentos\\kayqueprogramador\\mvpapp\\mvpapp\\views\\instituicoespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{647EFAA9-54AF-4A38-ADE6-8E7D93DBE0DD}|MvpApp\\MvpApp.csproj|solutionrelative:mvpapp\\views\\instituicoespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647EFAA9-54AF-4A38-ADE6-8E7D93DBE0DD}|MvpApp\\MvpApp.csproj|c:\\users\\kayqu\\onedrive\\documentos\\kayqueprogramador\\mvpapp\\mvpapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{647EFAA9-54AF-4A38-ADE6-8E7D93DBE0DD}|MvpApp\\MvpApp.csproj|solutionrelative:mvpapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647EFAA9-54AF-4A38-ADE6-8E7D93DBE0DD}|MvpApp\\MvpApp.csproj|c:\\users\\kayqu\\onedrive\\documentos\\kayqueprogramador\\mvpapp\\mvpapp\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{647EFAA9-54AF-4A38-ADE6-8E7D93DBE0DD}|MvpApp\\MvpApp.csproj|solutionrelative:mvpapp\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647EFAA9-54AF-4A38-ADE6-8E7D93DBE0DD}|MvpApp\\MvpApp.csproj|c:\\users\\kayqu\\onedrive\\documentos\\kayqueprogramador\\mvpapp\\mvpapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{647EFAA9-54AF-4A38-ADE6-8E7D93DBE0DD}|MvpApp\\MvpApp.csproj|solutionrelative:mvpapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647EFAA9-54AF-4A38-ADE6-8E7D93DBE0DD}|MvpApp\\MvpApp.csproj|c:\\users\\kayqu\\onedrive\\documentos\\kayqueprogramador\\mvpapp\\mvpapp\\data\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{647EFAA9-54AF-4A38-ADE6-8E7D93DBE0DD}|MvpApp\\MvpApp.csproj|solutionrelative:mvpapp\\data\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647EFAA9-54AF-4A38-ADE6-8E7D93DBE0DD}|MvpApp\\MvpApp.csproj|c:\\users\\kayqu\\onedrive\\documentos\\kayqueprogramador\\mvpapp\\mvpapp\\views\\instituicaodetalhapage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{647EFAA9-54AF-4A38-ADE6-8E7D93DBE0DD}|MvpApp\\MvpApp.csproj|solutionrelative:mvpapp\\views\\instituicaodetalhapage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647EFAA9-54AF-4A38-ADE6-8E7D93DBE0DD}|MvpApp\\MvpApp.csproj|c:\\users\\kayqu\\onedrive\\documentos\\kayqueprogramador\\mvpapp\\mvpapp\\views\\instituicaodetalhapage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{647EFAA9-54AF-4A38-ADE6-8E7D93DBE0DD}|MvpApp\\MvpApp.csproj|solutionrelative:mvpapp\\views\\instituicaodetalhapage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647EFAA9-54AF-4A38-ADE6-8E7D93DBE0DD}|MvpApp\\MvpApp.csproj|c:\\users\\kayqu\\onedrive\\documentos\\kayqueprogramador\\mvpapp\\mvpapp\\views\\doacaopage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{647EFAA9-54AF-4A38-ADE6-8E7D93DBE0DD}|MvpApp\\MvpApp.csproj|solutionrelative:mvpapp\\views\\doacaopage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647EFAA9-54AF-4A38-ADE6-8E7D93DBE0DD}|MvpApp\\MvpApp.csproj|c:\\users\\kayqu\\onedrive\\documentos\\kayqueprogramador\\mvpapp\\mvpapp\\views\\doacaopage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{647EFAA9-54AF-4A38-ADE6-8E7D93DBE0DD}|MvpApp\\MvpApp.csproj|solutionrelative:mvpapp\\views\\doacaopage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647EFAA9-54AF-4A38-ADE6-8E7D93DBE0DD}|MvpApp\\MvpApp.csproj|c:\\users\\kayqu\\onedrive\\documentos\\kayqueprogramador\\mvpapp\\mvpapp\\mvpapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{647EFAA9-54AF-4A38-ADE6-8E7D93DBE0DD}|MvpApp\\MvpApp.csproj|solutionrelative:mvpapp\\mvpapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647EFAA9-54AF-4A38-ADE6-8E7D93DBE0DD}|MvpApp\\MvpApp.csproj|c:\\users\\kayqu\\onedrive\\documentos\\kayqueprogramador\\mvpapp\\mvpapp\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{647EFAA9-54AF-4A38-ADE6-8E7D93DBE0DD}|MvpApp\\MvpApp.csproj|solutionrelative:mvpapp\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647EFAA9-54AF-4A38-ADE6-8E7D93DBE0DD}|MvpApp\\MvpApp.csproj|c:\\users\\kayqu\\onedrive\\documentos\\kayqueprogramador\\mvpapp\\mvpapp\\views\\cadastropage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{647EFAA9-54AF-4A38-ADE6-8E7D93DBE0DD}|MvpApp\\MvpApp.csproj|solutionrelative:mvpapp\\views\\cadastropage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647EFAA9-54AF-4A38-ADE6-8E7D93DBE0DD}|MvpApp\\MvpApp.csproj|c:\\users\\kayqu\\onedrive\\documentos\\kayqueprogramador\\mvpapp\\mvpapp\\views\\cadastropage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{647EFAA9-54AF-4A38-ADE6-8E7D93DBE0DD}|MvpApp\\MvpApp.csproj|solutionrelative:mvpapp\\views\\cadastropage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647EFAA9-54AF-4A38-ADE6-8E7D93DBE0DD}|MvpApp\\MvpApp.csproj|c:\\users\\kayqu\\onedrive\\documentos\\kayqueprogramador\\mvpapp\\mvpapp\\models\\instituicao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{647EFAA9-54AF-4A38-ADE6-8E7D93DBE0DD}|MvpApp\\MvpApp.csproj|solutionrelative:mvpapp\\models\\instituicao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kayqu\\.nuget\\packages\\microsoft.maui.resizetizer\\8.0.100\\buildTransitive\\Microsoft.Maui.Resizetizer.After.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kayqu\\OneDrive\\Documentos\\kayqueProgramador\\MvpApp\\MvpApp\\obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MvpApp\\obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kayqu\\.nuget\\packages\\microsoft.maui.controls.build.tasks\\8.0.100\\buildTransitive\\netstandard2.0\\Microsoft.Maui.Controls.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647EFAA9-54AF-4A38-ADE6-8E7D93DBE0DD}|MvpApp\\MvpApp.csproj|c:\\users\\kayqu\\onedrive\\documentos\\kayqueprogramador\\mvpapp\\mvpapp\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{647EFAA9-54AF-4A38-ADE6-8E7D93DBE0DD}|MvpApp\\MvpApp.csproj|solutionrelative:mvpapp\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647EFAA9-54AF-4A38-ADE6-8E7D93DBE0DD}|MvpApp\\MvpApp.csproj|c:\\users\\kayqu\\onedrive\\documentos\\kayqueprogramador\\mvpapp\\mvpapp\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{647EFAA9-54AF-4A38-ADE6-8E7D93DBE0DD}|MvpApp\\MvpApp.csproj|solutionrelative:mvpapp\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InstituicoesPage.xaml",
+              "DocumentMoniker": "C:\\Users\\kayqu\\OneDrive\\Documentos\\kayqueProgramador\\MvpApp\\MvpApp\\Views\\InstituicoesPage.xaml",
+              "RelativeDocumentMoniker": "MvpApp\\Views\\InstituicoesPage.xaml",
+              "ToolTip": "C:\\Users\\kayqu\\OneDrive\\Documentos\\kayqueProgramador\\MvpApp\\MvpApp\\Views\\InstituicoesPage.xaml",
+              "RelativeToolTip": "MvpApp\\Views\\InstituicoesPage.xaml",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-14T14:02:29.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DoacaoPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\kayqu\\OneDrive\\Documentos\\kayqueProgramador\\MvpApp\\MvpApp\\Views\\DoacaoPage.xaml.cs",
+              "RelativeDocumentMoniker": "MvpApp\\Views\\DoacaoPage.xaml.cs",
+              "ToolTip": "C:\\Users\\kayqu\\OneDrive\\Documentos\\kayqueProgramador\\MvpApp\\MvpApp\\Views\\DoacaoPage.xaml.cs",
+              "RelativeToolTip": "MvpApp\\Views\\DoacaoPage.xaml.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAIBJwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T19:38:12.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DatabaseService.cs",
+              "DocumentMoniker": "C:\\Users\\kayqu\\OneDrive\\Documentos\\kayqueProgramador\\MvpApp\\MvpApp\\Data\\DatabaseService.cs",
+              "RelativeDocumentMoniker": "MvpApp\\Data\\DatabaseService.cs",
+              "ToolTip": "C:\\Users\\kayqu\\OneDrive\\Documentos\\kayqueProgramador\\MvpApp\\MvpApp\\Data\\DatabaseService.cs",
+              "RelativeToolTip": "MvpApp\\Data\\DatabaseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T13:57:18.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\kayqu\\OneDrive\\Documentos\\kayqueProgramador\\MvpApp\\MvpApp\\MainPage.xaml",
+              "RelativeDocumentMoniker": "MvpApp\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\kayqu\\OneDrive\\Documentos\\kayqueProgramador\\MvpApp\\MvpApp\\MainPage.xaml",
+              "RelativeToolTip": "MvpApp\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-14T13:57:40.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\kayqu\\OneDrive\\Documentos\\kayqueProgramador\\MvpApp\\MvpApp\\App.xaml",
+              "RelativeDocumentMoniker": "MvpApp\\App.xaml",
+              "ToolTip": "C:\\Users\\kayqu\\OneDrive\\Documentos\\kayqueProgramador\\MvpApp\\MvpApp\\App.xaml",
+              "RelativeToolTip": "MvpApp\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-14T13:54:38.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\kayqu\\OneDrive\\Documentos\\kayqueProgramador\\MvpApp\\MvpApp\\App.xaml.cs",
+              "RelativeDocumentMoniker": "MvpApp\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\kayqu\\OneDrive\\Documentos\\kayqueProgramador\\MvpApp\\MvpApp\\App.xaml.cs",
+              "RelativeToolTip": "MvpApp\\App.xaml.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA+wBcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T13:54:56.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InstituicoesPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\kayqu\\OneDrive\\Documentos\\kayqueProgramador\\MvpApp\\MvpApp\\Views\\InstituicoesPage.xaml.cs",
+              "RelativeDocumentMoniker": "MvpApp\\Views\\InstituicoesPage.xaml.cs",
+              "ToolTip": "C:\\Users\\kayqu\\OneDrive\\Documentos\\kayqueProgramador\\MvpApp\\MvpApp\\Views\\InstituicoesPage.xaml.cs",
+              "RelativeToolTip": "MvpApp\\Views\\InstituicoesPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T13:44:44.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DoacaoPage.xaml",
+              "DocumentMoniker": "C:\\Users\\kayqu\\OneDrive\\Documentos\\kayqueProgramador\\MvpApp\\MvpApp\\Views\\DoacaoPage.xaml",
+              "RelativeDocumentMoniker": "MvpApp\\Views\\DoacaoPage.xaml",
+              "ToolTip": "C:\\Users\\kayqu\\OneDrive\\Documentos\\kayqueProgramador\\MvpApp\\MvpApp\\Views\\DoacaoPage.xaml",
+              "RelativeToolTip": "MvpApp\\Views\\DoacaoPage.xaml",
+              "ViewState": "AgIAABIAAAAAAAAAAIBJwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-14T19:37:46.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "InstituicaoDetalhaPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\kayqu\\OneDrive\\Documentos\\kayqueProgramador\\MvpApp\\MvpApp\\Views\\InstituicaoDetalhaPage.xaml.cs",
+              "RelativeDocumentMoniker": "MvpApp\\Views\\InstituicaoDetalhaPage.xaml.cs",
+              "ToolTip": "C:\\Users\\kayqu\\OneDrive\\Documentos\\kayqueProgramador\\MvpApp\\MvpApp\\Views\\InstituicaoDetalhaPage.xaml.cs",
+              "RelativeToolTip": "MvpApp\\Views\\InstituicaoDetalhaPage.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAIBQwBQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T14:41:04.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "InstituicaoDetalhaPage.xaml",
+              "DocumentMoniker": "C:\\Users\\kayqu\\OneDrive\\Documentos\\kayqueProgramador\\MvpApp\\MvpApp\\Views\\InstituicaoDetalhaPage.xaml",
+              "RelativeDocumentMoniker": "MvpApp\\Views\\InstituicaoDetalhaPage.xaml",
+              "ToolTip": "C:\\Users\\kayqu\\OneDrive\\Documentos\\kayqueProgramador\\MvpApp\\MvpApp\\Views\\InstituicaoDetalhaPage.xaml",
+              "RelativeToolTip": "MvpApp\\Views\\InstituicaoDetalhaPage.xaml",
+              "ViewState": "AgIAAAkAAAAAAAAAAIBJwBQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-14T14:39:32.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\kayqu\\OneDrive\\Documentos\\kayqueProgramador\\MvpApp\\MvpApp\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "MvpApp\\MauiProgram.cs",
+              "ToolTip": "C:\\Users\\kayqu\\OneDrive\\Documentos\\kayqueProgramador\\MvpApp\\MvpApp\\MauiProgram.cs",
+              "RelativeToolTip": "MvpApp\\MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T13:56:20.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MvpApp.csproj",
+              "DocumentMoniker": "C:\\Users\\kayqu\\OneDrive\\Documentos\\kayqueProgramador\\MvpApp\\MvpApp\\MvpApp.csproj",
+              "RelativeDocumentMoniker": "MvpApp\\MvpApp.csproj",
+              "ToolTip": "C:\\Users\\kayqu\\OneDrive\\Documentos\\kayqueProgramador\\MvpApp\\MvpApp\\MvpApp.csproj",
+              "RelativeToolTip": "MvpApp\\MvpApp.csproj",
+              "ViewState": "AgIAACgAAAAAAAAAAAAwwDAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-14T16:32:48.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CadastroPage.xaml",
+              "DocumentMoniker": "C:\\Users\\kayqu\\OneDrive\\Documentos\\kayqueProgramador\\MvpApp\\MvpApp\\Views\\CadastroPage.xaml",
+              "RelativeDocumentMoniker": "MvpApp\\Views\\CadastroPage.xaml",
+              "ToolTip": "C:\\Users\\kayqu\\OneDrive\\Documentos\\kayqueProgramador\\MvpApp\\MvpApp\\Views\\CadastroPage.xaml",
+              "RelativeToolTip": "MvpApp\\Views\\CadastroPage.xaml",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwB4AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-14T14:02:14.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CadastroPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\kayqu\\OneDrive\\Documentos\\kayqueProgramador\\MvpApp\\MvpApp\\Views\\CadastroPage.xaml.cs",
+              "RelativeDocumentMoniker": "MvpApp\\Views\\CadastroPage.xaml.cs",
+              "ToolTip": "C:\\Users\\kayqu\\OneDrive\\Documentos\\kayqueProgramador\\MvpApp\\MvpApp\\Views\\CadastroPage.xaml.cs",
+              "RelativeToolTip": "MvpApp\\Views\\CadastroPage.xaml.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T13:44:20.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Instituicao.cs",
+              "DocumentMoniker": "C:\\Users\\kayqu\\OneDrive\\Documentos\\kayqueProgramador\\MvpApp\\MvpApp\\Models\\Instituicao.cs",
+              "RelativeDocumentMoniker": "MvpApp\\Models\\Instituicao.cs",
+              "ToolTip": "C:\\Users\\kayqu\\OneDrive\\Documentos\\kayqueProgramador\\MvpApp\\MvpApp\\Models\\Instituicao.cs",
+              "RelativeToolTip": "MvpApp\\Models\\Instituicao.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T13:57:01.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Microsoft.Maui.Resizetizer.After.targets",
+              "DocumentMoniker": "C:\\Users\\kayqu\\.nuget\\packages\\microsoft.maui.resizetizer\\8.0.100\\buildTransitive\\Microsoft.Maui.Resizetizer.After.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\.nuget\\packages\\microsoft.maui.resizetizer\\8.0.100\\buildTransitive\\Microsoft.Maui.Resizetizer.After.targets",
+              "ToolTip": "C:\\Users\\kayqu\\.nuget\\packages\\microsoft.maui.resizetizer\\8.0.100\\buildTransitive\\Microsoft.Maui.Resizetizer.After.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\.nuget\\packages\\microsoft.maui.resizetizer\\8.0.100\\buildTransitive\\Microsoft.Maui.Resizetizer.After.targets",
+              "ViewState": "AgIAAGYCAAAAAAAAAAAgwG8CAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-11-14T18:35:48.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "App.g.i.cs",
+              "DocumentMoniker": "C:\\Users\\kayqu\\OneDrive\\Documentos\\kayqueProgramador\\MvpApp\\MvpApp\\obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "RelativeDocumentMoniker": "MvpApp\\obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "ToolTip": "C:\\Users\\kayqu\\OneDrive\\Documentos\\kayqueProgramador\\MvpApp\\MvpApp\\obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "RelativeToolTip": "MvpApp\\obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwAMAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T16:34:48.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Microsoft.Maui.Controls.targets",
+              "DocumentMoniker": "C:\\Users\\kayqu\\.nuget\\packages\\microsoft.maui.controls.build.tasks\\8.0.100\\buildTransitive\\netstandard2.0\\Microsoft.Maui.Controls.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\.nuget\\packages\\microsoft.maui.controls.build.tasks\\8.0.100\\buildTransitive\\netstandard2.0\\Microsoft.Maui.Controls.targets",
+              "ToolTip": "C:\\Users\\kayqu\\.nuget\\packages\\microsoft.maui.controls.build.tasks\\8.0.100\\buildTransitive\\netstandard2.0\\Microsoft.Maui.Controls.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\.nuget\\packages\\microsoft.maui.controls.build.tasks\\8.0.100\\buildTransitive\\netstandard2.0\\Microsoft.Maui.Controls.targets",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-11-14T16:08:21.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\kayqu\\OneDrive\\Documentos\\kayqueProgramador\\MvpApp\\MvpApp\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "MvpApp\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\kayqu\\OneDrive\\Documentos\\kayqueProgramador\\MvpApp\\MvpApp\\MainPage.xaml.cs",
+              "RelativeToolTip": "MvpApp\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T13:57:50.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\kayqu\\OneDrive\\Documentos\\kayqueProgramador\\MvpApp\\MvpApp\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "MvpApp\\Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\kayqu\\OneDrive\\Documentos\\kayqueProgramador\\MvpApp\\MvpApp\\Models\\Usuario.cs",
+              "RelativeToolTip": "MvpApp\\Models\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T13:56:50.982Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

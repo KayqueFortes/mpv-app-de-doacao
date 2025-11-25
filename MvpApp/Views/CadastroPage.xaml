@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ContentPage 
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="MvpApp.Views.CadastroPage"
+    Title="Cadastro">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="20" Padding="30">
+
+            <!-- Logo -->
+            <Image Source="logo_doacao.png"
+                   HeightRequest="120"
+                   HorizontalOptions="Center"
+                   Aspect="AspectFit"/>
+
+            <!-- Email -->
+            <Label Text="Email"/>
+            <Entry x:Name="emailEntry"
+                   Placeholder="Digite seu email"
+                   Keyboard="Email"/>
+
+            <!-- Senha -->
+            <Label Text="Senha"/>
+            <Entry x:Name="senhaEntry"
+                   Placeholder="Digite sua senha"
+                   IsPassword="True"/>
+
+            <!-- Confirmação -->
+            <Label Text="Confirmar senha"/>
+            <Entry x:Name="confirmarEntry"
+                   Placeholder="Repita sua senha"
+                   IsPassword="True"/>
+
+            <!-- Botão cadastrar -->
+            <Button Text="Cadastrar"
+                    BackgroundColor="#007ACC"
+                    TextColor="White"
+                    FontAttributes="Bold"
+                    CornerRadius="8"
+                    Clicked="OnCadastrarClicked"/>
+
+            <HorizontalStackLayout HorizontalOptions="Center" Spacing="5">
+                <Label Text="Já possui cadastro?" />
+                <Label Text="Clique aqui"
+                       TextColor="Blue"
+                       TextDecorations="Underline">
+                    <Label.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnLoginTapped"/>
+                    </Label.GestureRecognizers>
+                </Label>
+            </HorizontalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

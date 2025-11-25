@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="MvpApp.Views.DoacaoPage"
+    Title="Doação">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="16">
+
+            <!-- Mostra o nome da instituição (recebida no construtor) -->
+            <Label x:Name="tituloLabel"
+                   FontSize="20"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"/>
+
+            <Label Text="Digite o valor da doação (R$):" />
+
+            <Entry x:Name="valorEntry"
+                   Placeholder="Ex: 50,00"
+                   Keyboard="Numeric" />
+
+            <Button Text="Gerar QR Code"
+                    BackgroundColor="#007ACC"
+                    TextColor="White"
+                    Clicked="OnGerarQrClicked" />
+
+            <!-- área onde o QR será desenhado -->
+            <Frame HasShadow="True" CornerRadius="8" Padding="8" HorizontalOptions="Center">
+                <!-- se você estiver usando Skia, troque por SKCanvasView; aqui deixo uma Image para simplificar -->
+                <Image x:Name="qrImage" WidthRequest="250" HeightRequest="250" />
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
+
+

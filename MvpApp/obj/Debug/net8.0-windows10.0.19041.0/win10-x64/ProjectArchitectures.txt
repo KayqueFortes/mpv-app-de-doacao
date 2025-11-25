@@ -1,0 +1,1 @@
+C:\Users\kayqu\OneDrive\Documentos\kayqueProgramador\MvpApp\MvpApp\MvpApp.csproj;x64
